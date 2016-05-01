@@ -28,3 +28,4 @@ typings/
 *.tgz
 *.tar
 *.gz
+config.bat
